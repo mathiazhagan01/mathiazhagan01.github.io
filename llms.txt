@@ -1,0 +1,20 @@
+# Mathiazhagan Dinesh
+
+> Official portfolio of Mathiazhagan Dinesh (Mathi), a Senior Android Developer in Gothenburg, Sweden, specializing in Android Automotive and in-car infotainment.
+
+## Portfolio
+
+- [Home and professional profile](https://mathiazhagan01.github.io/): Experience, selected automotive work, skills, education, and contact links.
+- [Creative interests](https://mathiazhagan01.github.io/#play): Singing, photography, videography, short film, blogging, and creative projects.
+- [Résumé (PDF)](https://mathiazhagan01.github.io/assets/documents/mathiazhagan-dinesh-resume.pdf)
+
+## Professional summary
+
+Mathiazhagan Dinesh is a Senior Android Developer with 12+ years of experience in Android applications and automotive infotainment. His experience includes Android, AOSP, Android Automotive OS (AAOS), Kotlin, Java, Jetpack Compose, Coroutines, System UI, CarPropertyManager, and Vehicle HAL (VHAL). His work has supported programs for Volvo Cars, Polestar, Lynk & Co, and GAC.
+
+## Verified profiles
+
+- [LinkedIn](https://www.linkedin.com/in/mathiazhagan01/)
+- [GitHub](https://github.com/mathiazhagan01)
+- [GitLab](https://gitlab.com/mathiazhagan01)
+- [Medium](https://mathiazhagan01.medium.com/)
