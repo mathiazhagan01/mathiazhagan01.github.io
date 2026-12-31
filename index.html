@@ -37,6 +37,25 @@
     <link rel="icon" type="image/jpeg" href="assets/images/mathiazhagan-dinesh.jpg">
     <link rel="me" href="https://www.linkedin.com/in/mathiazhagan01/">
     <link rel="me" href="https://github.com/mathiazhagan01">
+    <script>
+      (() => {
+        const key = "portfolio-theme";
+        const validThemes = ["system", "light", "dark"];
+        let preference = "system";
+
+        try {
+          const savedPreference = localStorage.getItem(key);
+          if (validThemes.includes(savedPreference)) preference = savedPreference;
+        } catch (error) {
+          console.warn("Theme preference could not be read.", error);
+        }
+
+        const followsDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.themePreference = preference;
+        document.documentElement.dataset.theme =
+          preference === "system" ? (followsDark ? "dark" : "light") : preference;
+      })();
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -118,6 +137,14 @@
           <a href="#career">Journey</a>
           <a href="assets/documents/mathiazhagan-dinesh-resume.pdf" download="Mathiazhagan-Dinesh-Resume.pdf" aria-label="Download resume (PDF)">Resume <span aria-hidden="true">&darr;</span></a>
           <a class="nav-contact" href="#contact">Contact</a>
+          <label class="theme-control">
+            <span>Theme</span>
+            <select id="theme-select" aria-label="Color theme">
+              <option value="system" selected>System</option>
+              <option value="light">Light</option>
+              <option value="dark">Dark</option>
+            </select>
+          </label>
         </nav>
       </div>
     </header>
