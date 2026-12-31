@@ -1,6 +1,43 @@
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#primary-navigation");
 
+const themeSelect = document.querySelector("#theme-select");
+const themePreferenceKey = "portfolio-theme";
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+
+if (themeSelect instanceof HTMLSelectElement) {
+  let themePreference = document.documentElement.dataset.themePreference ?? "system";
+  themeSelect.value = themePreference;
+
+  const applyTheme = () => {
+    const isDark =
+      themePreference === "dark" ||
+      (themePreference === "system" && systemTheme.matches);
+    document.documentElement.dataset.themePreference = themePreference;
+    document.documentElement.dataset.theme = isDark ? "dark" : "light";
+    if (themeColor instanceof HTMLMetaElement) {
+      themeColor.content = isDark ? "#101820" : "#233831";
+    }
+  };
+
+  themeSelect.addEventListener("change", () => {
+    themePreference = themeSelect.value;
+    applyTheme();
+    try {
+      localStorage.setItem(themePreferenceKey, themePreference);
+    } catch (error) {
+      console.warn("Theme preference could not be saved.", error);
+    }
+  });
+
+  systemTheme.addEventListener("change", () => {
+    if (themePreference === "system") applyTheme();
+  });
+
+  applyTheme();
+}
+
 if (menuButton && navigation) {
   menuButton.hidden = false;
   navigation.dataset.collapsed = "true";

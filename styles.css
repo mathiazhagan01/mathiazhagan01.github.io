@@ -1936,6 +1936,183 @@ h1 em {
   color: var(--rust);
 }
 
+.theme-control {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--forest);
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.theme-control select {
+  min-height: 34px;
+  padding: 4px 24px 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --forest: #dce9f5;
+  --forest-deep: #c5d8e8;
+  --forest-soft: #a8bfd4;
+  --paper: #101820;
+  --sky: #25445f;
+  --ink: #e7eff7;
+  --muted: #b5c4d2;
+  --line: #3b4d5d;
+  --pink: #22384a;
+  --mint: #263d50;
+  --rust: #8bc4e8;
+  --blue: #29445b;
+  --gold: #a3d5f0;
+}
+
+html[data-theme="dark"] body {
+  background: var(--paper);
+}
+
+html[data-theme="dark"] .site-header {
+  background: rgb(16 24 32 / 96%);
+}
+
+html[data-theme="dark"] .header-inner,
+html[data-theme="dark"] .journey-section .journey-item,
+html[data-theme="dark"] .journey-list,
+html[data-theme="dark"] .journey-extras,
+html[data-theme="dark"] .footer-links-label,
+html[data-theme="dark"] .footer-links a,
+html[data-theme="dark"] .footer-bottom {
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .primary-nav a {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .card-kicker,
+html[data-theme="dark"] .play-kicker,
+html[data-theme="dark"] .work-card-copy > p:not(.card-kicker),
+html[data-theme="dark"] .card-index,
+html[data-theme="dark"] .skill-groups p {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .hero {
+  background:
+    radial-gradient(ellipse at 82% 55%, rgb(255 255 255 / 10%), transparent 32%),
+    var(--sky);
+}
+
+html[data-theme="dark"] .hero .eyebrow,
+html[data-theme="dark"] .eyebrow-place,
+html[data-theme="dark"] .hero-intro,
+html[data-theme="dark"] .hero-nickname,
+html[data-theme="dark"] .hero-bottom {
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .hero-bottom,
+html[data-theme="dark"] .hero-bottom-line {
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .hero-bottom-line {
+  background: var(--line);
+}
+
+html[data-theme="dark"] .hero-art-caption,
+html[data-theme="dark"] .hero-art-foot {
+  color: #e7eff7;
+  text-shadow: 0 0 5px rgb(16 24 32 / 85%);
+}
+
+html[data-theme="dark"] .hero-photo-wrap {
+  background: #263d50;
+}
+
+html[data-theme="dark"] .hero-art-stamp {
+  color: #183246;
+}
+
+html[data-theme="dark"] .button-light {
+  background: #e7eff7;
+  color: #1b3345;
+}
+
+html[data-theme="dark"] .button-light:hover {
+  background: #fff;
+}
+
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .play-section,
+html[data-theme="dark"] .site-footer {
+  background: #182733;
+}
+
+html[data-theme="dark"] .skills-panel {
+  background: #253c4c;
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .about-facts div {
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .play-music,
+html[data-theme="dark"] .play-visual,
+html[data-theme="dark"] .play-writing,
+html[data-theme="dark"] .play-city,
+html[data-theme="dark"] .play-composers,
+html[data-theme="dark"] .play-csk {
+  background: #253c4c;
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .play-film {
+  background: #a7d5ef;
+  color: #183246;
+}
+
+html[data-theme="dark"] .play-film .play-kicker {
+  color: #183246;
+}
+
+html[data-theme="dark"] .play-film .play-card-link b {
+  color: #183246;
+}
+
+html[data-theme="dark"] .csk-photo-credit,
+html[data-theme="dark"] .csk-photo-credit a,
+html[data-theme="dark"] .play-composers .music-quote {
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .mock {
+  --forest: #233831;
+  --rust: #315f78;
+  --gold: #315f78;
+  --muted: #536572;
+}
+
+html[data-theme="dark"] .theme-control select {
+  border-color: var(--line);
+  background: #182733;
+  color: var(--ink);
+}
+
+@media (max-width: 650px) {
+  html[data-theme="dark"] .primary-nav {
+    border-color: var(--line);
+    background: #182733;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-inner {
     gap: 20px;
